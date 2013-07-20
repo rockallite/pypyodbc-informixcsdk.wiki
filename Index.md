@@ -1,1 +1,0 @@
-* [Connect to Informix database via Python on OS X Mountain Lion](Connect to Informix database via Python on OS X Mountain Lion)
