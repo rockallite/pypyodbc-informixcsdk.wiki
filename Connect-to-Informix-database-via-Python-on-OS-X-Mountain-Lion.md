@@ -43,7 +43,7 @@ To avoid the annoyance caused by `DYLD_LIBRARY_PATH`, soft link some dynamic lib
 
 Run the following command to install a modified version of [pypyodbc](http://code.google.com/p/pypyodbc/):
 
-    pip install git+https://github.com/rockallite/pypyodbc-informixcsdk.gi
+    pip install git+https://github.com/rockallite/pypyodbc-informixcsdk.git
 
 ### Try it
 
