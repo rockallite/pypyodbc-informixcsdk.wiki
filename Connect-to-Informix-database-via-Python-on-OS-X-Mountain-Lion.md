@@ -37,7 +37,7 @@ To avoid the annoyance caused by `DYLD_LIBRARY_PATH`, soft link some dynamic lib
 
     ln -s /Applications/IBM/informix/lib/cli/iclit09b.dylib /usr/local/lib/iclit09b.dylib
     ln -s /Applications/IBM/informix/lib/esql/igl4a304.dylib /usr/local/lib/igl4a304.dylib
-    ln -s /Applications/IBM/informix/lib/esql/iglxa304.dylib /usr/local/lib/iglxa304.dyli
+    ln -s /Applications/IBM/informix/lib/esql/iglxa304.dylib /usr/local/lib/iglxa304.dylib
 
 ### Install pypyodbc-informixcsdk
 
