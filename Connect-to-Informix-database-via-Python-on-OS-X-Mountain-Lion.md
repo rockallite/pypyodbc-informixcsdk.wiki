@@ -4,7 +4,7 @@ Here is my successful attempt to connect to Informix database v9.0 via Python on
 
 Download Informix Client SDK Developer Edition for Mac OS X x64, 64-bit, 3.70.FC4DE from here:
 
-* [http://www14.software.ibm.com/webapp/download/search.jsp?rs=ifxdl](http://www14.software.ibm.com/webapp/download/search.jsp?rs=ifxdl)
+* [https://www.ibm.com/marketing/iwm/tnd/search.jsp?rs=ifxdl](https://www.ibm.com/marketing/iwm/tnd/search.jsp?rs=ifxdl)
 
 Choose Mac OS X operating system from the dropdown list.
 
