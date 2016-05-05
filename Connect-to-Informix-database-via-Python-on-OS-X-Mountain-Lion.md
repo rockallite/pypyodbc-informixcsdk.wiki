@@ -60,12 +60,12 @@ Open a Python interactive interpreter, type the following commands:
 
 If the last line prints `(None,)`, you're done. Otherwise, check again from the beginning.
 
-### Why not...?
+### FAQ
 * Why not DSN?
 
   _Answer:_ While it passes test in `iodbctest`, connecting with DSN in `pyodbc` or `pypyodbc` crashes the Python interpreter.
 
-* Why not `pyodbc` which is likely more efficent?
+* Why don't you use `pyodbc` which is likely more efficent?
 
   _Answer:_ Due to a bug in Informix Client SDK (probably), a NULL value in an integer / float column of a row  returned by `pyodbc` will crash the Python interpreter. I've no idea about C, so I'm not touching the source code of it.
 
