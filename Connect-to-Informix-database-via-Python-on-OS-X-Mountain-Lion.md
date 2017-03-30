@@ -6,7 +6,7 @@ Download Informix Client SDK Developer Edition for Mac OS X x64, 64-bit, 3.70.FC
 
 * [https://www.ibm.com/marketing/iwm/tnd/search.jsp?rs=ifxdl](https://www.ibm.com/marketing/iwm/tnd/search.jsp?rs=ifxdl)
 
-Choose Mac OS X operating system from the dropdown list.
+Choose *Mac OS X* operating system from the dropdown list. You may need to register on IBM website in order to download it.
 
 Then extract the downloaded .tar file to a folder, and run the following Terminal command inside the folder:
 
@@ -51,7 +51,13 @@ Open a Python interactive interpreter, type the following commands:
 
     import pypyodbc
     # Replace database-related parameters with your own values!
-    conn = pypyodbc.connect(driver='iclit09b.dylib', server='your_server', db='your_db', uid='username', pwd='password')
+    # Don't use DSN; see FAQ for why.
+    conn = pypyodbc.connect(
+        driver='iclit09b.dylib',
+        server='your_server',
+        db='your_db',
+        uid='username',
+        pwd='password')
     cursor = conn.cursor()
     cursor.execute('CREATE TEMP TABLE ttbl (num DECIMAL(14, 2))')
     cursor.execute('INSERT INTO ttbl VALUES (NULL)')
@@ -67,7 +73,7 @@ If the last line prints `(None,)`, you're done. Otherwise, check again from the 
 
 * Why don't you use `pyodbc` which is likely more efficent?
 
-  _Answer:_ Due to a bug in Informix Client SDK (probably), a NULL value in an integer / float column of a row  returned by `pyodbc` will crash the Python interpreter. I've no idea about C, so I'm not touching the source code of it.
+  _Answer:_ Due to a bug in Informix Client SDK (probably), a NULL value in an integer / float column of a row  returned by `pyodbc` will crash the Python interpreter. I've no idea about C, so I won't touch the source code of it.
 
 * How about `informixdb` or `ibm-db` modules?
 
