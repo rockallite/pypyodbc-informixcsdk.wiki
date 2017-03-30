@@ -41,7 +41,7 @@ To avoid the annoyance caused by `DYLD_LIBRARY_PATH`, soft link some dynamic lib
 
 ### Install pypyodbc-informixcsdk
 
-Run the following command to install a modified version of [pypyodbc](http://code.google.com/p/pypyodbc/):
+Run the following command to install **pypyodbc-informixcsdk**, a modified version of **pypyodbc** ([original project link](https://github.com/jiangwen365/pypyodbc)):
 
     pip install git+https://github.com/rockallite/pypyodbc-informixcsdk.git
 
@@ -50,7 +50,7 @@ Run the following command to install a modified version of [pypyodbc](http://cod
 Open a Python interactive interpreter, type the following commands:
 
     import pypyodbc
-    # Replace database-related parameters with your own values!
+    # Replace database-related arguments with your own values!
     # Don't use DSN; see FAQ for why.
     conn = pypyodbc.connect(
         driver='iclit09b.dylib',
