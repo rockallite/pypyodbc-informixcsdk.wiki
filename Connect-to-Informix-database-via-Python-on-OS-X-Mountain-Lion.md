@@ -50,14 +50,20 @@ Run the following command to install **pypyodbc-informixcsdk**, a modified versi
 Open a Python interactive interpreter, type the following commands:
 
     import pypyodbc
-    # Replace database-related arguments with your own values!
+
+    # Fill these with proper values!
+    server = 'your_server_name'
+    db = 'your_database_name'
+    uid = 'your_database_username'
+    pwd = 'your_database_password'
+
     # Don't use DSN; see FAQ for why.
     conn = pypyodbc.connect(
         driver='iclit09b.dylib',
-        server='your_server',
-        db='your_db',
-        uid='username',
-        pwd='password')
+        server=server,
+        db=db,
+        uid=uid,
+        pwd=pwd)
     cursor = conn.cursor()
     cursor.execute('CREATE TEMP TABLE ttbl (num DECIMAL(14, 2))')
     cursor.execute('INSERT INTO ttbl VALUES (NULL)')
