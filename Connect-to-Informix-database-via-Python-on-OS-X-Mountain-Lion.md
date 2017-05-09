@@ -28,6 +28,7 @@ Open `~/.bash_profile` in a text editor, append the following lines:
 
     export INFORMIXDIR=/Applications/IBM/informix
     export INFORMIXSQLHOSTS=/usr/local/etc/sqlhosts
+    export ODBCINI=/Library/ODBC/odbc.ini
 
 Remember to restart Terminal to take effects.
 
@@ -41,7 +42,7 @@ To avoid the annoyance caused by `DYLD_LIBRARY_PATH`, soft link some dynamic lib
 
 ### Install pypyodbc-informixcsdk
 
-Run the following command to install **pypyodbc-informixcsdk**, a modified version of **pypyodbc** ([original project link](https://github.com/jiangwen365/pypyodbc)):
+Run the following command to install **pypyodbc-informixcsdk**, a modified version of [**pypyodbc**](https://github.com/jiangwen365/pypyodbc):
 
     pip install git+https://github.com/rockallite/pypyodbc-informixcsdk.git
 
