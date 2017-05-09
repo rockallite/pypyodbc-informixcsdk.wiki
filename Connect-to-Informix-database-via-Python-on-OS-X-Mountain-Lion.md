@@ -52,19 +52,14 @@ Open a Python interactive interpreter, type the following commands:
 
     import pypyodbc
 
-    # Fill these with proper values!
-    server = 'your_server_name'
-    db = 'your_database_name'
-    uid = 'your_database_username'
-    pwd = 'your_database_password'
-
-    # Don't use DSN; see FAQ for why.
+    # Fill these with proper values.
+    # And don't use DSN! See FAQ for why.
     conn = pypyodbc.connect(
         driver='iclit09b.dylib',
-        server=server,
-        db=db,
-        uid=uid,
-        pwd=pwd)
+        server='your_server_name',
+        db='your_database',
+        uid='your_username',
+        pwd='your_password')
     cursor = conn.cursor()
     cursor.execute('CREATE TEMP TABLE ttbl (num DECIMAL(14, 2))')
     cursor.execute('INSERT INTO ttbl VALUES (NULL)')
