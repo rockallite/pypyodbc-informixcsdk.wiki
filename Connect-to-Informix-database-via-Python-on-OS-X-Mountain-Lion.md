@@ -80,3 +80,7 @@ If the last line prints `(None,)`, you're done. Otherwise, check again from the 
 * How about `informixdb` or `ibm-db` modules?
 
   _Answer:_ `informixdb` isn't maintained for years. It's hard to compile. Even if you manage to compile it, you'll find it throwing out exceptions on Date / DataTime data types. `ibm-db` is for Informix database of version 11 and above, and it's using a different underlaying architecture.
+
+* I just want a GUI Informix query tool for OS X. Any recommendations?
+
+  _Answer:_ [RazorSQL](https://razorsql.com/) (Commercial, $99.95 for a single user license) or [SQuirreL SQL Client](http://www.squirrelsql.org/) (LGPL). Both are Java-based, which means you may need to install Java runtime and JDBC driver for Informix (RazorSQL has one built-in).
